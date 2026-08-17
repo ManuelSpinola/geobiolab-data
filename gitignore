@@ -1,0 +1,19 @@
+# Archivos de datos geoespaciales pesados
+# (estos van como assets en GitHub Releases, no en el árbol del repo)
+*.gpkg
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.zip
+*.rds
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de R (por si algún día trabajas aquí con R)
+.Rhistory
+.Rproj.user/
